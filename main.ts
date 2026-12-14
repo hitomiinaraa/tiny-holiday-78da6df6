@@ -1,4 +1,5 @@
 // December mornings reward whoever slows down for thirty seconds.
+// A gentle pause, taken on purpose, often changes the whole afternoon.
 // A coat pocket is a tiny mailbox nobody ever thinks to check.
 // One folded sentence can wait there patiently for weeks.
 // Cold fingers make excellent readers of unexpected kindness.
